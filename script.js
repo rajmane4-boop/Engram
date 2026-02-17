@@ -27,7 +27,12 @@ if (marked && hljs) {
 function renderMarkdown(text) {
   if (!text) return '';
   if (marked && marked.parse) {
-    return '<div class="markdown-content">' + marked.parse(text) + '</div>';
+    // Pre-process: convert image markdown with data: or file: URIs to <img> tags
+    // marked.parse() can choke on extremely long base64 URLs
+    let processed = text.replace(/!\[([^\]]*)\]\(((?:data:|file:\/\/)[^)]+)\)/g,
+      (match, alt, src) => `<img src="${src}" alt="${alt}" style="max-width:100%;border-radius:8px;margin:0.5rem 0;" />`
+    );
+    return '<div class="markdown-content">' + marked.parse(processed) + '</div>';
   }
   // Fallback: escape HTML and preserve line breaks
   return text.replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\n/g, '<br>');
