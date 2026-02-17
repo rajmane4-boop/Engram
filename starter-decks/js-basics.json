@@ -1,0 +1,90 @@
+[
+    {
+        "id": "js001",
+        "title": "What is a closure?",
+        "front": "**Closure** in JavaScript\n\nWhat is a closure and why is it useful?\n\n```js\nfunction outer() {\n  let count = 0;\n  return function inner() {\n    count++;\n    return count;\n  };\n}\n```",
+        "back": "A **closure** is a function that **remembers the variables** from its outer scope even after the outer function has returned.\n\nIn the example, `inner()` has access to `count` even after `outer()` finishes.\n\n### Use cases:\n- Data privacy / encapsulation\n- Factory functions\n- Callbacks & event handlers\n- Memoization",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "js002",
+        "title": "var vs let vs const",
+        "front": "What are the differences between `var`, `let`, and `const`?\n\n```js\nvar a = 1;\nlet b = 2;\nconst c = 3;\n```",
+        "back": "| Feature | `var` | `let` | `const` |\n|---------|-------|-------|--------|\n| Scope | Function | Block | Block |\n| Hoisted | ✅ (undefined) | ✅ (TDZ) | ✅ (TDZ) |\n| Re-assign | ✅ | ✅ | ❌ |\n| Re-declare | ✅ | ❌ | ❌ |\n\n**TDZ** = Temporal Dead Zone — accessing before declaration throws `ReferenceError`.\n\n> **Best practice:** Use `const` by default, `let` when you need to reassign, avoid `var`.",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "js003",
+        "title": "== vs ===",
+        "front": "What is the difference between `==` and `===` in JavaScript?\n\n```js\n0 == '0'    // ?\n0 === '0'   // ?\nnull == undefined  // ?\n```",
+        "back": "- `==` (loose equality) — converts types before comparing\n- `===` (strict equality) — **no type conversion**\n\n### Answers:\n```js\n0 == '0'           // true  (string '0' → number 0)\n0 === '0'          // false (different types)\nnull == undefined  // true  (special JS rule)\n```\n\n> **Rule:** Always use `===` unless you have a specific reason for `==`.",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "js004",
+        "title": "What is the Event Loop?",
+        "front": "Explain the **JavaScript Event Loop**.\n\nWhat will this print and why?\n\n```js\nconsole.log('1');\nsetTimeout(() => console.log('2'), 0);\nPromise.resolve().then(() => console.log('3'));\nconsole.log('4');\n```",
+        "back": "**Output:** `1, 4, 3, 2`\n\n### How the Event Loop works:\n1. **Call Stack** — runs synchronous code (`1`, `4`)\n2. **Microtask Queue** — Promises go here, run **before** macrotasks (`3`)\n3. **Macrotask Queue** — `setTimeout`, `setInterval` go here (`2`)\n\n> Microtasks always execute before the next macrotask!",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "js005",
+        "title": "Array Methods: map vs filter vs reduce",
+        "front": "What do `map()`, `filter()`, and `reduce()` do?\n\nGiven: `const nums = [1, 2, 3, 4, 5];`\n\nWrite one example of each.",
+        "back": "```js\nconst nums = [1, 2, 3, 4, 5];\n\n// map — transform each element\nnums.map(n => n * 2);        // [2, 4, 6, 8, 10]\n\n// filter — keep elements that pass test\nnums.filter(n => n > 3);     // [4, 5]\n\n// reduce — accumulate into single value\nnums.reduce((sum, n) => sum + n, 0); // 15\n```\n\n| Method | Returns | Use case |\n|--------|---------|----------|\n| `map` | New array (same length) | Transform data |\n| `filter` | New array (≤ length) | Select subset |\n| `reduce` | Single value | Aggregate |",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "js006",
+        "title": "What is 'this' in JavaScript?",
+        "front": "Explain the `this` keyword in JavaScript.\n\nWhat does `this` refer to in each case?\n\n```js\n// 1. Global\nconsole.log(this);\n\n// 2. Object method\nconst obj = { greet() { console.log(this); } };\n\n// 3. Arrow function\nconst arrow = () => console.log(this);\n```",
+        "back": "### `this` depends on **how** the function is called:\n\n| Context | `this` refers to |\n|---------|------------------|\n| Global (non-strict) | `window` / `global` |\n| Object method | The object itself |\n| Arrow function | Inherits from enclosing scope |\n| `new` keyword | The new instance |\n| `call/apply/bind` | Explicitly set |\n\n> **Arrow functions** do NOT have their own `this` — they capture it from where they were **defined**.",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "js007",
+        "title": "Promises & async/await",
+        "front": "Convert this **Promise chain** to **async/await**:\n\n```js\nfetch('/api/user')\n  .then(res => res.json())\n  .then(data => console.log(data))\n  .catch(err => console.error(err));\n```",
+        "back": "```js\nasync function getUser() {\n  try {\n    const res = await fetch('/api/user');\n    const data = await res.json();\n    console.log(data);\n  } catch (err) {\n    console.error(err);\n  }\n}\n```\n\n### Key points:\n- `async` functions **always return a Promise**\n- `await` pauses execution until the Promise resolves\n- Use `try/catch` for error handling\n- Can use `Promise.all()` for parallel awaits",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "js008",
+        "title": "Spread & Rest Operators",
+        "front": "What does `...` do in JavaScript?\n\n```js\n// Example 1\nconst arr = [1, 2, 3];\nconst copy = [...arr, 4, 5];\n\n// Example 2\nfunction sum(...nums) {\n  return nums.reduce((a, b) => a + b);\n}\n```",
+        "back": "The `...` operator has **two uses**:\n\n### 1. Spread (expanding)\n```js\nconst copy = [...arr, 4, 5]; // [1, 2, 3, 4, 5]\nconst obj2 = { ...obj1, name: 'new' }; // clone + override\n```\n\n### 2. Rest (collecting)\n```js\nfunction sum(...nums) { } // nums = [all arguments]\nconst [first, ...rest] = [1, 2, 3]; // first=1, rest=[2,3]\n```\n\n> **Spread** = unpacking | **Rest** = packing",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    }
+]

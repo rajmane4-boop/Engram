@@ -1,0 +1,49 @@
+{
+  "name": "engram",
+  "productName": "Engram",
+  "version": "1.0.0",
+  "description": "Smart flashcard app with AI generation, spaced repetition, and markdown support",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "keywords": [
+    "flashcards",
+    "spaced-repetition",
+    "study",
+    "ai"
+  ],
+  "author": "Pushkaraj Mane",
+  "license": "ISC",
+  "type": "commonjs",
+  "build": {
+    "appId": "com.engram.app",
+    "productName": "Engram",
+    "win": {
+      "icon": "icon.ico",
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "installerIcon": "icon.ico"
+    },
+    "files": [
+      "**/*",
+      "!.git/**",
+      "!.agent/**",
+      "!.gemini/**"
+    ]
+  },
+  "devDependencies": {
+    "electron": "^40.4.1",
+    "electron-builder": "^26.7.0"
+  },
+  "dependencies": {
+    "highlight.js": "^11.11.1",
+    "marked": "^17.0.2",
+    "papaparse": "^5.5.3"
+  }
+}

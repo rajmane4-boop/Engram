@@ -1,0 +1,90 @@
+[
+    {
+        "id": "cap001",
+        "title": "Capital of France",
+        "front": "What is the **capital** of **France**? 🇫🇷",
+        "back": "# Paris\n\n- **Population:** ~2.1 million (city), ~12 million (metro)\n- **Known for:** Eiffel Tower, Louvre Museum, Notre-Dame\n- **River:** Seine\n- **Fun fact:** Paris is called *\"La Ville Lumière\"* (The City of Light)",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "cap002",
+        "title": "Capital of Japan",
+        "front": "What is the **capital** of **Japan**? 🇯🇵",
+        "back": "# Tokyo\n\n- **Population:** ~14 million (city), ~37 million (metro — **world's largest**)\n- **Known for:** Shibuya Crossing, Tokyo Tower, Akihabara\n- **Fun fact:** Tokyo was called *Edo* until 1868",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "cap003",
+        "title": "Capital of Brazil",
+        "front": "What is the **capital** of **Brazil**? 🇧🇷\n\n> Hint: It's NOT Rio de Janeiro!",
+        "back": "# Brasília\n\n- **Population:** ~3 million\n- **Founded:** 1960 (purpose-built capital)\n- **Known for:** Modernist architecture by Oscar Niemeyer\n- **Fun fact:** The city layout is shaped like an airplane when viewed from above",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "cap004",
+        "title": "Capital of Australia",
+        "front": "What is the **capital** of **Australia**? 🇦🇺\n\n> Hint: It's NOT Sydney!",
+        "back": "# Canberra\n\n- **Population:** ~450,000\n- **Founded:** 1913 (planned capital)\n- **Known for:** Parliament House, Australian War Memorial\n- **Fun fact:** Canberra was chosen as a compromise between rivals Sydney and Melbourne",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "cap005",
+        "title": "Capital of Canada",
+        "front": "What is the **capital** of **Canada**? 🇨🇦\n\n> Hint: It's NOT Toronto or Vancouver!",
+        "back": "# Ottawa\n\n- **Population:** ~1 million\n- **Province:** Ontario\n- **Known for:** Parliament Hill, Rideau Canal\n- **Fun fact:** Queen Victoria chose Ottawa as the capital in 1857",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "cap006",
+        "title": "Capital of India",
+        "front": "What is the **capital** of **India**? 🇮🇳",
+        "back": "# New Delhi\n\n- **Population:** ~1 million (New Delhi), ~32 million (Delhi NCR metro)\n- **Known for:** India Gate, Red Fort, Lotus Temple\n- **Designed by:** Edwin Lutyens & Herbert Baker (1911–1931)\n- **Fun fact:** Delhi has been a capital city for multiple empires over 1,000+ years",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "cap007",
+        "title": "Capital of South Africa",
+        "front": "What is the **capital** of **South Africa**? 🇿🇦\n\n> Trick question! There are **three**.",
+        "back": "# South Africa has THREE capitals!\n\n| Branch | Capital | Purpose |\n|--------|---------|--------|\n| Executive | **Pretoria** | President's office |\n| Legislative | **Cape Town** | Parliament |\n| Judicial | **Bloemfontein** | Supreme Court |\n\n> **Fun fact:** South Africa is the only country in the world with three capital cities!",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "cap008",
+        "title": "Capital of Egypt",
+        "front": "What is the **capital** of **Egypt**? 🇪🇬",
+        "back": "# Cairo\n\n- **Arabic:** القاهرة (Al-Qāhirah — \"The Victorious\")\n- **Population:** ~21 million (metro — largest city in Africa)\n- **Known for:** Pyramids of Giza, Egyptian Museum, Khan el-Khalili\n- **River:** Nile\n- **Fun fact:** Cairo is building a brand-new administrative capital 45km east of the city",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    }
+]

@@ -1,0 +1,90 @@
+[
+    {
+        "id": "es001",
+        "title": "Hola – Hello",
+        "front": "How do you say **\"Hello\"** in Spanish?",
+        "back": "# ¡Hola!\n\n**Pronunciation:** OH-lah\n\n### Common greetings:\n- **¡Buenos días!** — Good morning\n- **¡Buenas tardes!** — Good afternoon\n- **¡Buenas noches!** — Good evening",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "es002",
+        "title": "Gracias – Thank you",
+        "front": "How do you say **\"Thank you\"** in Spanish?",
+        "back": "# Gracias\n\n**Pronunciation:** GRAH-see-ahs\n\n### Variations:\n- **Muchas gracias** — Thank you very much\n- **Mil gracias** — A thousand thanks\n- **De nada** — You're welcome",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "es003",
+        "title": "¿Cómo estás? – How are you?",
+        "front": "How do you ask **\"How are you?\"** in Spanish?",
+        "back": "# ¿Cómo estás?\n\n**Pronunciation:** KOH-moh ehs-TAHS\n\n### Responses:\n- **Bien, gracias** — Fine, thanks\n- **Muy bien** — Very well\n- **Más o menos** — So-so\n- **Mal** — Bad",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "es004",
+        "title": "Numbers 1–10",
+        "front": "What are the **numbers 1 through 10** in Spanish?",
+        "back": "| # | Spanish | Pronunciation |\n|---|---------|---------------|\n| 1 | **Uno** | OO-noh |\n| 2 | **Dos** | dohs |\n| 3 | **Tres** | trehs |\n| 4 | **Cuatro** | KWAH-troh |\n| 5 | **Cinco** | SEEN-koh |\n| 6 | **Seis** | says |\n| 7 | **Siete** | see-EH-teh |\n| 8 | **Ocho** | OH-choh |\n| 9 | **Nueve** | NWEH-beh |\n| 10 | **Diez** | dee-EHS |",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "es005",
+        "title": "Days of the Week",
+        "front": "What are the **days of the week** in Spanish?",
+        "back": "| English | Spanish |\n|---------|---------|\n| Monday | **Lunes** |\n| Tuesday | **Martes** |\n| Wednesday | **Miércoles** |\n| Thursday | **Jueves** |\n| Friday | **Viernes** |\n| Saturday | **Sábado** |\n| Sunday | **Domingo** |\n\n> 💡 In Spanish, days of the week are **not** capitalized!",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "es006",
+        "title": "Colors",
+        "front": "What are these **colors** in Spanish?\n\n- Red\n- Blue\n- Green\n- Yellow\n- Black\n- White",
+        "back": "| English | Spanish |\n|---------|---------|\n| Red | **Rojo** |\n| Blue | **Azul** |\n| Green | **Verde** |\n| Yellow | **Amarillo** |\n| Black | **Negro** |\n| White | **Blanco** |\n| Orange | **Naranja** |\n| Purple | **Morado** |",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "es007",
+        "title": "¿Dónde está...? – Where is...?",
+        "front": "How do you ask **\"Where is...?\"** in Spanish?\n\nExample: \"Where is the bathroom?\"",
+        "back": "# ¿Dónde está...?\n\n**Pronunciation:** DOHN-deh ehs-TAH\n\n### Examples:\n- **¿Dónde está el baño?** — Where is the bathroom?\n- **¿Dónde está la estación?** — Where is the station?\n- **¿Dónde está el hotel?** — Where is the hotel?\n\n> Use **está** for location, **es** for identity",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "es008",
+        "title": "Quiero – I want",
+        "front": "How do you say **\"I want...\"** in Spanish?\n\nExample: \"I want water.\"",
+        "back": "# Quiero...\n\n**Pronunciation:** kee-EH-roh\n\n### Examples:\n- **Quiero agua** — I want water\n- **Quiero comer** — I want to eat\n- **No quiero** — I don't want\n- **Quisiera...** — I would like... *(polite)*",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    }
+]

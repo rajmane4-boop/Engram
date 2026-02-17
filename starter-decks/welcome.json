@@ -1,0 +1,46 @@
+[
+    {
+        "id": "welcome001",
+        "title": "Welcome to Engram! 🎯",
+        "front": "# Welcome to **Engram**!\n\nYour smart flashcard companion.\n\nClick **Flip** below to see how this works →",
+        "back": "🎉 You flipped your first card!\n\n### How to study:\n1. Read the **front** of the card\n2. Think of the answer\n3. Click **Flip** to reveal\n4. Rate yourself: **Again**, **Hard**, **Good**, or **Easy**\n\n> The app will schedule your next review using spaced repetition — you'll see hard cards more often!",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "welcome002",
+        "title": "Markdown Formatting ✨",
+        "front": "## How do I format my cards?\n\nEngram supports **Markdown**!\n\nFlip to see examples →",
+        "back": "### Text formatting:\n- **Bold** → `**Bold**`\n- *Italic* → `*Italic*`\n- ~~Strikethrough~~ → `~~Strikethrough~~`\n\n### Code blocks:\n```js\nconst greeting = 'Hello!';\nconsole.log(greeting);\n```\n\n### Lists, tables, headings — all supported!\n\n> 💡 Look for the ✨ Markdown badge on the input fields.",
+        "createdAt": "2026-01-01T00:00:01.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "welcome003",
+        "title": "Magic Create with AI 🤖",
+        "front": "## Create cards **instantly** with AI\n\nDon't type cards manually — let AI do it!\n\nFlip to learn how →",
+        "back": "### Setup (one time):\n1. Click the **⚙️ gear** icon in the header\n2. Get a **free** Gemini API key → link is right there\n3. Paste it in and click **Save**\n\n### Generate cards:\n1. Find the **✨ Magic Create** section\n2. Type any topic: `\"React hooks\"`, `\"WW2 causes\"`, etc.\n3. Click **⚡ Generate Cards**\n4. Done! Cards appear instantly.\n\n> You can also **drag & drop images** onto the text fields!",
+        "createdAt": "2026-01-01T00:00:02.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    },
+    {
+        "id": "welcome004",
+        "title": "Pro Tips 💡",
+        "front": "## Power User Tips\n\nEngram has hidden superpowers!\n\nFlip to discover them →",
+        "back": "### Keyboard shortcuts (work even when minimized!):\n- **Ctrl+Shift+F** → Quick-capture card from clipboard\n- **Ctrl+Shift+S** → Jump into study mode\n\n### Features to explore:\n- 📌 **Widget Mode** — pin as small floating window\n- 🔀 **Cram Mode** — shuffle and rapid-fire study\n- 📊 **Heatmap** — track your daily streak\n- 📥 **Import/Export** — CSV & Anki compatible\n- 💾 **Backup** — export your entire deck as JSON\n\n> Delete these welcome cards anytime — they're just here to help!",
+        "createdAt": "2026-01-01T00:00:03.000Z",
+        "interval": 0,
+        "repetitions": 0,
+        "easeFactor": 2.5,
+        "nextReviewDate": null
+    }
+]
