@@ -298,6 +298,39 @@ ipcMain.handle('validate-api-key', async (event, { provider, key }) => {
 });
 
 ipcMain.handle('ai-generate-cards', async (event, { provider, key, topic, count }) => {
+    // Robust parser — handles arrays, wrapped objects, markdown fences
+    function parseAIResponse(text) {
+        // Strip markdown fences if present
+        let cleaned = text.replace(/```json\n?/gi, '').replace(/```\n?/g, '').trim();
+
+        let parsed;
+        try {
+            parsed = JSON.parse(cleaned);
+        } catch (e) {
+            // Try to extract JSON array from the text
+            const arrayMatch = cleaned.match(/\[[\s\S]*\]/);
+            if (arrayMatch) {
+                parsed = JSON.parse(arrayMatch[0]);
+            } else {
+                throw new Error('Could not parse AI response as JSON');
+            }
+        }
+
+        // If it's already an array, use it
+        if (Array.isArray(parsed)) return parsed.filter(c => c.front && c.back);
+
+        // If it's an object with an array property (e.g. {flashcards: [...]})
+        if (typeof parsed === 'object' && parsed !== null) {
+            for (const key of Object.keys(parsed)) {
+                if (Array.isArray(parsed[key])) {
+                    return parsed[key].filter(c => c.front && c.back);
+                }
+            }
+        }
+
+        throw new Error('AI response was not in expected format');
+    }
+
     const prompt = `Generate exactly ${count || 5} flashcards about: "${topic}"
 
 Return ONLY a valid JSON array, no markdown fences, no explanation. Each object must have exactly these fields:
@@ -311,6 +344,7 @@ Example format:
 Make the cards educational, varied in difficulty, and rich with markdown formatting.`;
 
     try {
+        let cards;
         if (provider === 'gemini') {
             const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${key}`;
             const body = JSON.stringify({
@@ -327,9 +361,9 @@ Make the cards educational, varied in difficulty, and rich with markdown formatt
             }, body);
 
             const text = result.candidates?.[0]?.content?.parts?.[0]?.text;
+            console.log('[AI] Gemini raw response text:', text?.substring(0, 500));
             if (!text) throw new Error('Empty response from Gemini');
-            const cards = JSON.parse(text);
-            return { success: true, cards };
+            cards = parseAIResponse(text);
 
         } else if (provider === 'openai') {
             const url = 'https://api.openai.com/v1/chat/completions';
@@ -351,15 +385,21 @@ Make the cards educational, varied in difficulty, and rich with markdown formatt
             }, body);
 
             const text = result.choices?.[0]?.message?.content;
+            console.log('[AI] OpenAI raw response text:', text?.substring(0, 500));
             if (!text) throw new Error('Empty response from OpenAI');
-            // Strip markdown fences if present
-            const cleaned = text.replace(/```json\n?/g, '').replace(/```\n?/g, '').trim();
-            const cards = JSON.parse(cleaned);
-            return { success: true, cards };
+            cards = parseAIResponse(text);
+        } else {
+            return { success: false, error: 'Unknown provider' };
         }
 
-        return { success: false, error: 'Unknown provider' };
+        if (!cards || cards.length === 0) {
+            return { success: false, error: 'AI returned no cards. Try rephrasing your topic.' };
+        }
+        console.log(`[AI] Successfully parsed ${cards.length} cards`);
+        return { success: true, cards };
+
     } catch (err) {
+        console.error('[AI] Generation error:', err.message);
         const msg = err.message || 'Unknown error';
         if (msg.includes('RATE_LIMIT') || msg.includes('429') || msg.includes('quota')) {
             return { success: false, error: 'RATE_LIMIT', detail: 'Too many requests. Please wait 60 seconds and try again.' };
